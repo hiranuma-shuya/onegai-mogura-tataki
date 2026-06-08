@@ -16,6 +16,19 @@
 		0A1000082D06500100A00001 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1000182D06500100A00001 /* AudioManager.swift */; };
 		0A1000092D06500100A00001 /* Audio in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000192D06500100A00001 /* Audio */; };
 		0A10000A2D06500100A00001 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A10001A2D06500100A00001 /* PurchaseManager.swift */; };
+		0A1000C02D06500100A00001 /* Icon-20.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D02D06500100A00001 /* Icon-20.png */; };
+		0A1000C12D06500100A00001 /* Icon-29.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D12D06500100A00001 /* Icon-29.png */; };
+		0A1000C22D06500100A00001 /* Icon-40.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D22D06500100A00001 /* Icon-40.png */; };
+		0A1000C32D06500100A00001 /* Icon-58.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D32D06500100A00001 /* Icon-58.png */; };
+		0A1000C42D06500100A00001 /* Icon-60.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D42D06500100A00001 /* Icon-60.png */; };
+		0A1000C52D06500100A00001 /* Icon-76.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D52D06500100A00001 /* Icon-76.png */; };
+		0A1000C62D06500100A00001 /* Icon-80.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D62D06500100A00001 /* Icon-80.png */; };
+		0A1000C72D06500100A00001 /* Icon-87.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D72D06500100A00001 /* Icon-87.png */; };
+		0A1000C82D06500100A00001 /* Icon-120.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D82D06500100A00001 /* Icon-120.png */; };
+		0A1000C92D06500100A00001 /* Icon-152.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000D92D06500100A00001 /* Icon-152.png */; };
+		0A1000CA2D06500100A00001 /* Icon-167.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000DA2D06500100A00001 /* Icon-167.png */; };
+		0A1000CB2D06500100A00001 /* Icon-180.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000DB2D06500100A00001 /* Icon-180.png */; };
+		0A1000CC2D06500100A00001 /* Icon-1024.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A1000DC2D06500100A00001 /* Icon-1024.png */; };
 		0A2000012D06500100B00001 /* OnegaiMoguraTatakiUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2000112D06500100B00001 /* OnegaiMoguraTatakiUITests.swift */; };
 /* End PBXBuildFile section */
 
@@ -41,11 +54,45 @@
 		0A1000192D06500100A00001 /* Audio */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Audio; sourceTree = "<group>"; };
 		0A10001A2D06500100A00001 /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
 		0A10001B2D06500100A00001 /* Configuration.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Configuration.storekit; sourceTree = "<group>"; };
+		0A10001D2D06500100A00001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0A1000D02D06500100A00001 /* Icon-20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-20.png"; sourceTree = "<group>"; };
+		0A1000D12D06500100A00001 /* Icon-29.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-29.png"; sourceTree = "<group>"; };
+		0A1000D22D06500100A00001 /* Icon-40.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-40.png"; sourceTree = "<group>"; };
+		0A1000D32D06500100A00001 /* Icon-58.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-58.png"; sourceTree = "<group>"; };
+		0A1000D42D06500100A00001 /* Icon-60.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-60.png"; sourceTree = "<group>"; };
+		0A1000D52D06500100A00001 /* Icon-76.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-76.png"; sourceTree = "<group>"; };
+		0A1000D62D06500100A00001 /* Icon-80.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-80.png"; sourceTree = "<group>"; };
+		0A1000D72D06500100A00001 /* Icon-87.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-87.png"; sourceTree = "<group>"; };
+		0A1000D82D06500100A00001 /* Icon-120.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-120.png"; sourceTree = "<group>"; };
+		0A1000D92D06500100A00001 /* Icon-152.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-152.png"; sourceTree = "<group>"; };
+		0A1000DA2D06500100A00001 /* Icon-167.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-167.png"; sourceTree = "<group>"; };
+		0A1000DB2D06500100A00001 /* Icon-180.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-180.png"; sourceTree = "<group>"; };
+		0A1000DC2D06500100A00001 /* Icon-1024.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-1024.png"; sourceTree = "<group>"; };
 		0A2000102D06500100B00001 /* OnegaiMoguraTatakiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OnegaiMoguraTatakiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0A2000112D06500100B00001 /* OnegaiMoguraTatakiUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnegaiMoguraTatakiUITests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		0A10001E2D06500100A00001 /* AppIcons */ = {
+			isa = PBXGroup;
+			children = (
+				0A1000D02D06500100A00001 /* Icon-20.png */,
+				0A1000D12D06500100A00001 /* Icon-29.png */,
+				0A1000D22D06500100A00001 /* Icon-40.png */,
+				0A1000D32D06500100A00001 /* Icon-58.png */,
+				0A1000D42D06500100A00001 /* Icon-60.png */,
+				0A1000D52D06500100A00001 /* Icon-76.png */,
+				0A1000D62D06500100A00001 /* Icon-80.png */,
+				0A1000D72D06500100A00001 /* Icon-87.png */,
+				0A1000D82D06500100A00001 /* Icon-120.png */,
+				0A1000D92D06500100A00001 /* Icon-152.png */,
+				0A1000DA2D06500100A00001 /* Icon-167.png */,
+				0A1000DB2D06500100A00001 /* Icon-180.png */,
+				0A1000DC2D06500100A00001 /* Icon-1024.png */,
+			);
+			path = AppIcons;
+			sourceTree = "<group>";
+		};
 		0A1000202D06500100A00001 = {
 			isa = PBXGroup;
 			children = (
@@ -66,6 +113,8 @@
 				0A1000152D06500100A00001 /* ReusableViews.swift */,
 				0A1000182D06500100A00001 /* AudioManager.swift */,
 				0A10001A2D06500100A00001 /* PurchaseManager.swift */,
+				0A10001D2D06500100A00001 /* Info.plist */,
+				0A10001E2D06500100A00001 /* AppIcons */,
 				0A1000172D06500100A00001 /* Sprites */,
 				0A1000192D06500100A00001 /* Audio */,
 			);
@@ -175,6 +224,19 @@
 			files = (
 				0A1000072D06500100A00001 /* Sprites in Resources */,
 				0A1000092D06500100A00001 /* Audio in Resources */,
+				0A1000C02D06500100A00001 /* Icon-20.png in Resources */,
+				0A1000C12D06500100A00001 /* Icon-29.png in Resources */,
+				0A1000C22D06500100A00001 /* Icon-40.png in Resources */,
+				0A1000C32D06500100A00001 /* Icon-58.png in Resources */,
+				0A1000C42D06500100A00001 /* Icon-60.png in Resources */,
+				0A1000C52D06500100A00001 /* Icon-76.png in Resources */,
+				0A1000C62D06500100A00001 /* Icon-80.png in Resources */,
+				0A1000C72D06500100A00001 /* Icon-87.png in Resources */,
+				0A1000C82D06500100A00001 /* Icon-120.png in Resources */,
+				0A1000C92D06500100A00001 /* Icon-152.png in Resources */,
+				0A1000CA2D06500100A00001 /* Icon-167.png in Resources */,
+				0A1000CB2D06500100A00001 /* Icon-180.png in Resources */,
+				0A1000CC2D06500100A00001 /* Icon-1024.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -356,20 +418,13 @@
 		0A1000722D06500100A00001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_ON_DEMAND_RESOURCES = NO;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "おねがいモグラたたき";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OnegaiMoguraTataki/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.local.OnegaiMoguraTataki;
@@ -384,20 +439,13 @@
 		0A1000732D06500100A00001 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_ON_DEMAND_RESOURCES = NO;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "おねがいモグラたたき";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OnegaiMoguraTataki/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.local.OnegaiMoguraTataki;
