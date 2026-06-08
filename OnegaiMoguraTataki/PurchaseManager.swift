@@ -22,7 +22,7 @@ enum PurchaseState: Equatable {
 
 @MainActor
 final class PurchaseManager: ObservableObject {
-    static let fullUnlockProductID = "com.local.OnegaiMoguraTataki.fullunlock"
+    static let fullUnlockProductID = "com.hiranumashuya.onegaimoguratataki.fullunlock"
 
     @Published private(set) var fullUnlockProduct: Product?
     @Published private(set) var state: PurchaseState = .idle
@@ -121,7 +121,7 @@ final class PurchaseManager: ObservableObject {
         Task { [weak self] in
             for await result in Transaction.updates {
                 guard let self else { return }
-                guard let transaction = try? await self.checkVerified(result) else { continue }
+                guard let transaction = try? self.checkVerified(result) else { continue }
                 await self.updateEntitlement(for: transaction)
                 await transaction.finish()
             }

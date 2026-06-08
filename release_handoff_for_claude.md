@@ -51,27 +51,25 @@ App Store Connectで新規アプリを作成してください。
 
 Bundle IDはApple Developer側で正式に作成してからApp Store Connectに紐づける必要があります。
 
-### 2. Bundle IDを正式化
+### 2. Bundle ID
 
-現在のローカルBundle ID:
-
-```text
-com.local.OnegaiMoguraTataki
-```
-
-これは本番向きではないので、正式なBundle IDに変更してください。
-
-候補:
+本番Bundle ID:
 
 ```text
 com.hiranumashuya.onegaimoguratataki
 ```
 
-変更対象:
+Xcode側のBundle IDは本番値に変更済みです。
 
-- Xcode project の `PRODUCT_BUNDLE_IDENTIFIER`
-- App Store Connect のアプリBundle ID
-- IAP商品との紐付け
+```text
+PRODUCT_BUNDLE_IDENTIFIER = com.hiranumashuya.onegaimoguratataki
+```
+
+UITestターゲット:
+
+```text
+com.hiranumashuya.onegaimoguratataki.UITests
+```
 
 ### 3. In-App Purchase商品を作成
 
@@ -83,11 +81,13 @@ com.hiranumashuya.onegaimoguratataki
 非消耗型
 ```
 
-商品ID候補:
+商品ID:
 
 ```text
 com.hiranumashuya.onegaimoguratataki.fullunlock
 ```
+
+Xcode側のStoreKit設定とコード内Product IDもこの値に変更済みです。
 
 商品名候補:
 
