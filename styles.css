@@ -302,6 +302,12 @@ img {
   font-weight: 800;
 }
 
+.contact-line {
+  margin: 18px 0 0;
+  font-weight: 900;
+  word-break: break-word;
+}
+
 .site-footer {
   padding: 34px 0;
   background: rgba(63, 34, 15, 0.08);
@@ -359,4 +365,3 @@ img {
     margin: 0 auto;
   }
 }
-

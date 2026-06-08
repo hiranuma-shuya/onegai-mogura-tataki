@@ -48,16 +48,19 @@
       <section class="panel">
         <h2>お問い合わせ</h2>
         <p>
-          不具合報告やご相談は、GitHub Issuesで受け付けます。
-          送信内容は公開される場合があるため、氏名、住所、電話番号、メールアドレス、注文番号などの個人情報は書き込まないでください。
+          不具合報告やご相談は、以下のメールアドレスまでご連絡ください。
+          端末名、iOSバージョン、発生した画面、操作内容を添えていただくと確認がスムーズです。
         </p>
         <p class="notice">
-          GitHub Pagesで公開後、このボタンは公開リポジトリの問い合わせページへ自動でつながります。
+          お問い合わせの内容によっては、返信までお時間をいただく場合があります。
         </p>
         <div class="cta-row">
-          <a id="issue-link" class="button primary" href="https://github.com/" rel="noopener">問い合わせを作成</a>
+          <a class="button primary" href="mailto:hiranuma.shuya@gmail.com?subject=%E3%81%8A%E3%81%AD%E3%81%8C%E3%81%84%E3%83%A2%E3%82%B0%E3%83%A9%E3%81%9F%E3%81%9F%E3%81%8D%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
           <a class="button secondary" href="privacy-policy.html">プライバシーポリシー</a>
         </div>
+        <p class="contact-line">
+          <a href="mailto:hiranuma.shuya@gmail.com">hiranuma.shuya@gmail.com</a>
+        </p>
       </section>
     </article>
   </main>
@@ -72,19 +75,5 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var link = document.getElementById("issue-link");
-      var host = window.location.hostname;
-      var path = window.location.pathname.split("/").filter(Boolean);
-      if (!link || !host.endsWith(".github.io")) return;
-      var owner = host.replace(".github.io", "");
-      var repo = path.length > 0 ? path[0] : owner + ".github.io";
-      var title = encodeURIComponent("おねがいモグラたたき サポート問い合わせ");
-      var body = encodeURIComponent("お問い合わせ内容:\n\n発生した画面:\n\n端末名 / iOSバージョン:\n\n※個人情報は書き込まないでください。");
-      link.href = "https://github.com/" + owner + "/" + repo + "/issues/new?title=" + title + "&body=" + body;
-    })();
-  </script>
 </body>
 </html>
-
