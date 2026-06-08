@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート | おねがいモグラたたき</title>
+  <meta name="description" content="おねがいモグラたたきのサポート情報。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="サイト内ナビゲーション">
+      <a class="brand" href="index.html">
+        <img src="assets/mole_happy.png" alt="">
+        <span>おねがいモグラたたき</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">サービス</a>
+        <a href="privacy-policy.html">プライバシー</a>
+        <a href="support.html">サポート</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <p class="eyebrow">Support</p>
+      <h1 class="page-title"><span>サポート</span></h1>
+      <p class="lead">おねがいモグラたたきで困ったときの確認項目です。</p>
+    </section>
+
+    <article class="policy">
+      <section class="panel">
+        <h2>よくある質問</h2>
+        <h3>購入した内容を復元したい</h3>
+        <p>アプリの「設定」または「保護者の方へ」から「購入を復元する」を押してください。</p>
+
+        <h3>BGMや効果音を止めたい</h3>
+        <p>アプリ内の「設定」から、BGM、効果音、振動を個別に切り替えできます。</p>
+
+        <h3>子どもが誤って購入しないか心配です</h3>
+        <p>購入画面の前に保護者確認があります。購入処理はAppleの確認画面を通じて行われます。</p>
+
+        <h3>ゲームを途中でやめたい</h3>
+        <p>ゲーム画面左上のストップボタンから、ステージ選択またはホームへ戻れます。</p>
+      </section>
+
+      <section class="panel">
+        <h2>お問い合わせ</h2>
+        <p>
+          不具合報告やご相談は、GitHub Issuesで受け付けます。
+          送信内容は公開される場合があるため、氏名、住所、電話番号、メールアドレス、注文番号などの個人情報は書き込まないでください。
+        </p>
+        <p class="notice">
+          GitHub Pagesで公開後、このボタンは公開リポジトリの問い合わせページへ自動でつながります。
+        </p>
+        <div class="cta-row">
+          <a id="issue-link" class="button primary" href="https://github.com/" rel="noopener">問い合わせを作成</a>
+          <a class="button secondary" href="privacy-policy.html">プライバシーポリシー</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 おねがいモグラたたき</span>
+      <span>
+        <a href="index.html">サービス</a>
+        <a href="privacy-policy.html">プライバシー</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var link = document.getElementById("issue-link");
+      var host = window.location.hostname;
+      var path = window.location.pathname.split("/").filter(Boolean);
+      if (!link || !host.endsWith(".github.io")) return;
+      var owner = host.replace(".github.io", "");
+      var repo = path.length > 0 ? path[0] : owner + ".github.io";
+      var title = encodeURIComponent("おねがいモグラたたき サポート問い合わせ");
+      var body = encodeURIComponent("お問い合わせ内容:\n\n発生した画面:\n\n端末名 / iOSバージョン:\n\n※個人情報は書き込まないでください。");
+      link.href = "https://github.com/" + owner + "/" + repo + "/issues/new?title=" + title + "&body=" + body;
+    })();
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,46 @@
+{
+  "identifier" : "A7A6C90E-3E84-4938-8C7D-7A7D5C9FA301",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "300",
+      "familyShareable" : true,
+      "internalID" : "1E5ED2CB-D3F9-45F4-A6F3-CB4AAED6D8BB",
+      "localizations" : [
+        {
+          "description" : "ふつう・むずかしいモード、速いおねがい、追加ステージをすべて解放します。",
+          "displayName" : "遊び放題パック",
+          "locale" : "ja_JP"
+        },
+        {
+          "description" : "Unlock normal and hard modes, faster requests, and all extra stages.",
+          "displayName" : "Full Play Pack",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.local.OnegaiMoguraTataki.fullunlock",
+      "referenceName" : "Onegai Mogura Tataki Full Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0",
+    "_developerTeamID" : "0000000000",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "ja_JP",
+    "_storeKitErrors" : [
+
+    ],
+    "_storefront" : "JPN"
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
